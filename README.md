@@ -1,6 +1,6 @@
 # AP Scout
 
-Wi-Fi access point finder and troubleshooting tool for Windows, by Dialsoft LLC (theITguy.com).
+Wi-Fi access point finder and troubleshooting tool for Windows and Android, by Dialsoft LLC (theITguy.com).
 
 ## Download
 
@@ -8,7 +8,11 @@ Wi-Fi access point finder and troubleshooting tool for Windows, by Dialsoft LLC 
 
 Run it from a folder you can write to (Desktop, Downloads, or `C:\Tools`), not Program Files, so it can update itself.
 
-Once installed, AP Scout checks this page every 6 hours and offers new versions automatically. Each update is verified against `APScout.exe.sha256` before it installs.
+**[⬇ Download AP Scout for Android](https://github.com/Dialsoft/apscout-releases/raw/main/APScout.apk)** — current version: **1.0.0** (Android 8 or newer)
+
+Open the downloaded file on the phone and allow installing from your browser when Android asks. Give AP Scout Location permission ("While using the app", "Precise") - Android only shows Wi-Fi scans to apps that have it. For fast scanning (surveys, Find), turn off Developer options > Wi-Fi scan throttling.
+
+Once installed, AP Scout (Windows and Android) checks this page every 6 hours and offers new versions automatically. Each update is verified against its SHA-256 fingerprint (`APScout.exe.sha256`, `APScout.apk.sha256`) before it installs.
 
 ## Manual, video & release notes
 

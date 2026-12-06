@@ -1,5 +1,19 @@
 # AP Scout – release notes
 
+## Android 1.0.0 — 2026-12-06
+
+First release of **AP Scout for Android** ([download](https://github.com/Dialsoft/apscout-releases/raw/main/APScout.apk)):
+
+- **Now**: your connection with a health-colored border, signal history, the step-by-step check (Wi-Fi, IP, gateway, internet, DNS), findings with what to try, and drops grouped by access point.
+- **Access points**: every AP heard, grouped by physical AP, with Wi-Fi generation, security, 802.11r/k/v, clients and channel load. **Find** (warmer / colder meter) and **Label**.
+- **Channels**: 2.4 / 5 / 6 GHz graphs and who shares each channel.
+- **Survey**: floor plans per floor, scale in feet, Walk mode, Voice / Handheld / Data / Basic goals, pass / fail, signal, best / second AP, which-AP and ping heatmaps.
+- **Best practices**: the same audit as Windows, with UniFi and Meraki fix guides.
+- **Ping**: gateway and internet delay, loss, jitter and call quality (MOS); DNS check.
+- **Log** and site notes; sites that switch automatically.
+- **Documents**: client report and site documentation as PDF (Android's Save as PDF), or shared as text.
+- Read-only **UniFi / Meraki** controller connection; automatic updates.
+
 Every AP Scout version and what changed in it, newest first. AP Scout checks for new versions by itself and shows these notes before it updates.
 
 User manual: [dialsoft.com/ap-scout/manual](https://dialsoft.com/ap-scout/manual/) · [PDF](https://dialsoft.com/ap-scout/AP-Scout-Manual.pdf) · Explainer video: [dialsoft.com/ap-scout](https://dialsoft.com/ap-scout/#video)
