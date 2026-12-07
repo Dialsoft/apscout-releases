@@ -17,7 +17,7 @@ Once installed, AP Scout (Windows and Android) checks this page every 6 hours an
 ## Manual, video & release notes
 
 - **[User manual](https://dialsoft.com/ap-scout/manual/)** – every feature step by step, with pictures; also as a [printable PDF](https://dialsoft.com/ap-scout/AP-Scout-Manual.pdf).
-- **[Explainer video (2 min)](ap-scout-explainer.mp4)** – also on [dialsoft.com/ap-scout](https://dialsoft.com/ap-scout/#video).
+- **[Explainer video (3 min, Windows & Android)](ap-scout-explainer.mp4)** – also on [dialsoft.com/ap-scout](https://dialsoft.com/ap-scout/#video).
 - **[Release notes](CHANGELOG.md)** – every version and what changed.
 - Inside AP Scout, hover over anything – a heading, a number or a button – for a plain-English explanation.
 
