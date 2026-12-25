@@ -18,6 +18,11 @@ Every AP Scout version and what changed in it, newest first. AP Scout checks for
 
 User manual: [dialsoft.com/ap-scout/manual](https://dialsoft.com/ap-scout/manual/) · [PDF](https://dialsoft.com/ap-scout/AP-Scout-Manual.pdf) · Explainer video: [dialsoft.com/ap-scout](https://dialsoft.com/ap-scout/#video)
 
+## 2.4.1 – December 25, 2026
+- **🧰 New installer** ([APScout-Setup.exe](https://github.com/Dialsoft/apscout-releases/raw/main/APScout-Setup.exe)): the animated Dialsoft setup used by all Dialsoft products. It installs AP Scout for everyone who uses the PC (Program Files\Dialsoft\AP Scout), adds it to the Start menu (Dialsoft group) and, if you like, the desktop, and lists it in Settings > Apps with an uninstaller. Your sites, labels, floor plans and logs stay unless you tick the box to delete them.
+- **Installed copies update themselves through Setup:** AP Scout downloads the new Setup, checks its fingerprint, asks Windows for permission once, updates quietly and starts again. The portable APScout.exe still updates itself in place.
+- Release notes now come with AP Scout (APScout.RLN in its folder, and What's new in Setup).
+
 ## 2.4.0 – November 3, 2026
 - **🗂 Site documentation** (Tools menu) fills itself in from UniFi or Meraki and from what AP Scout hears over the air: networks with their VLANs, subnets and DHCP ranges; every SSID's settings; every access point with its model, IP, MAC, serial number, firmware, floor and the switch port it's plugged into; gateways and switches. Save it as a PDF, copy it as text, or add it to the client report.
 - **📚 How-to guides** (Tools menu): step-by-step UniFi and Meraki fixes, each ending with “How to confirm it worked”. They also appear under each Best practices item.

@@ -4,15 +4,17 @@ Wi-Fi access point finder and troubleshooting tool for Windows and Android, by D
 
 ## Download
 
-**[⬇ Download AP Scout (latest)](https://github.com/Dialsoft/apscout-releases/raw/main/APScout.exe)** — current version: **2.4.0**
+**[⬇ Download AP Scout Setup (Windows installer)](https://github.com/Dialsoft/apscout-releases/raw/main/APScout-Setup.exe)** — current version: **2.4.1**
 
-Run it from a folder you can write to (Desktop, Downloads, or `C:\Tools`), not Program Files, so it can update itself.
+Installs AP Scout for everyone on the PC (Program Files\Dialsoft\AP Scout), with Start menu and desktop shortcuts and an uninstaller in Settings > Apps. Installed copies update themselves through Setup (Windows asks for permission once per update).
+
+**[⬇ Download AP Scout portable (single EXE)](https://github.com/Dialsoft/apscout-releases/raw/main/APScout.exe)** — same version, no installation. Run it from a folder you can write to (Desktop, Downloads, or `C:\Tools`) so it can update itself in place.
 
 **[⬇ Download AP Scout for Android](https://github.com/Dialsoft/apscout-releases/raw/main/APScout.apk)** — current version: **1.0.0** (Android 8 or newer)
 
 Open the downloaded file on the phone and allow installing from your browser when Android asks. Give AP Scout Location permission ("While using the app", "Precise") - Android only shows Wi-Fi scans to apps that have it. For fast scanning (surveys, Find), turn off Developer options > Wi-Fi scan throttling.
 
-Once installed, AP Scout (Windows and Android) checks this page every 6 hours and offers new versions automatically. Each update is verified against its SHA-256 fingerprint (`APScout.exe.sha256`, `APScout.apk.sha256`) before it installs.
+Once installed, AP Scout (Windows and Android) checks this page every 6 hours and offers new versions automatically. Each update is verified against its SHA-256 fingerprint (`APScout-Setup.exe.sha256`, `APScout.exe.sha256`, `APScout.apk.sha256`) before it installs.
 
 ## Manual, video & release notes
 
